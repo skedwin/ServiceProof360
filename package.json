@@ -1,0 +1,12 @@
+{
+  "$schema": "https://www.schemastore.org/package.json",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run admin:dev",
+    "build": "npm run admin:build",
+    "admin:dev": "npm --prefix frontend run dev -- --host 127.0.0.1",
+    "admin:build": "npm --prefix frontend run build",
+    "admin:preview": "npm --prefix frontend run preview"
+  }
+}

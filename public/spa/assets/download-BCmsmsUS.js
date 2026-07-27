@@ -1,0 +1,1 @@
+import{c as a}from"./index-oYR888iM.js";async function r(n,i){const o=await a.get(n,{responseType:"blob"}),c=o.headers["content-disposition"]?.match(/filename="?([^"]+)"?/i)?.[1]||i,t=window.URL.createObjectURL(o.data),e=document.createElement("a");e.href=t,e.download=c,document.body.appendChild(e),e.click(),e.remove(),window.URL.revokeObjectURL(t)}export{r as d};
